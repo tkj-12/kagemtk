@@ -1,0 +1,2 @@
+# kagemtk
+fu*k mediatek
