@@ -86,4 +86,10 @@ KageMTK/
 
 ## License
 
-No license file is currently specified in this repository. Unless a license is added, all rights remain with the copyright holder; reuse and redistribution are not automatically permitted.
+
+Kage MTK is licensed under the **GNU General Public License v2.0 (GPL-2.0)**.
+
+You may use, modify, and redistribute this software under the terms of the GPL-2.0. Include a copy of the license in the repository as `LICENSE`.
+
+Full license text: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
+
